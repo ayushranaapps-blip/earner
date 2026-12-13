@@ -1,0 +1,5 @@
+.env
+data/
+sites/
+__pycache__/
+.vercel/
